@@ -659,7 +659,7 @@ npm run build
     <tr>
       <td align="center">
         <div style="font-size: 2em;">📧</div>
-        <b>Author:</b> <a href="mailto:pmehta305@gatech.edu">pmehta305@gatech.edu</a>
+        <b>Author:</b> <a href="mailto:***REDACTED:email-address***">***REDACTED:email-address***</a>
       </td>
       <td align="center">
         <div style="font-size: 2em;">🐙</div>
